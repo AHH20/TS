@@ -1,0 +1,375 @@
+[
+  {
+    "ContainingType": "Telesecundaria.Controllers.DocumentosController",
+    "Method": "GetAll",
+    "RelativePath": "api/v1/Documentos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.DocumentosController",
+    "Method": "GetById",
+    "RelativePath": "api/v1/Documentos/ConsultarDocumento/{claveDocumento}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveDocumento",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.DocumentosController",
+    "Method": "Upload",
+    "RelativePath": "api/v1/Documentos/SubirDocumento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ClaveExpediente",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "NombreTipoDocumento",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Archivo",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.EmpleadoRolController",
+    "Method": "GetAll",
+    "RelativePath": "api/v1/EmpleadoRol",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.EmpleadoRolController",
+    "Method": "Create",
+    "RelativePath": "api/v1/EmpleadoRol",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Telesecundaria.DTOs.EmpleadoRol.Request.EmpleadoRolCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.EmpleadoRolController",
+    "Method": "GetById",
+    "RelativePath": "api/v1/EmpleadoRol/ConsultarRol/{claveRol}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveRol",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.EmpleadosController",
+    "Method": "GetAll",
+    "RelativePath": "api/v1/Empleados",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.EmpleadosController",
+    "Method": "Create",
+    "RelativePath": "api/v1/Empleados",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Telesecundaria.DTOs.Empleados.Request.EmpleadoCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.EmpleadosController",
+    "Method": "Update",
+    "RelativePath": "api/v1/Empleados/actualizarEmpleado/{claveEmpleado}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveEmpleado",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Telesecundaria.DTOs.Empleados.Request.EmpleadoUpdateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.EmpleadosController",
+    "Method": "GetById",
+    "RelativePath": "api/v1/Empleados/ConsultarEmpleado/{claveEmpleado}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveEmpleado",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.EmpleadosController",
+    "Method": "Delete",
+    "RelativePath": "api/v1/Empleados/eliminarEmpleado/{claveEmpleado}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveEmpleado",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.ExpedientesController",
+    "Method": "GetAll",
+    "RelativePath": "api/v1/Expedientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.ExpedientesController",
+    "Method": "create",
+    "RelativePath": "api/v1/Expedientes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Telesecundaria.DTOs.Expedientes.Request.ExpedienteCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.ExpedientesController",
+    "Method": "Update",
+    "RelativePath": "api/v1/Expedientes/actualizarExpediente/{claveExpediente}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveExpediente",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Telesecundaria.DTOs.Expedientes.Request.ExpedienteUpdateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.ExpedientesController",
+    "Method": "GetById",
+    "RelativePath": "api/v1/Expedientes/ConsultarExpediente/{claveExpediente}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveExpediente",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.ExpedientesController",
+    "Method": "Delete",
+    "RelativePath": "api/v1/Expedientes/eliminarExpediente/{claveExpediente}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveExpediente",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.RolesController",
+    "Method": "GetAll",
+    "RelativePath": "api/v1/Roles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.RolesController",
+    "Method": "Create",
+    "RelativePath": "api/v1/Roles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Telesecundaria.DTOs.Roles.Request.RolesCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.RolesController",
+    "Method": "GetById",
+    "RelativePath": "api/v1/Roles/ConsultarRoles/{claveRol}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveRol",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.UsuariosController",
+    "Method": "GetAll",
+    "RelativePath": "api/v1/Usuarios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.UsuariosController",
+    "Method": "Create",
+    "RelativePath": "api/v1/Usuarios",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Telesecundaria.DTOs.Usuarios.Request.UsuarioCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.UsuariosController",
+    "Method": "Update",
+    "RelativePath": "api/v1/Usuarios/actualizarUsuario/{claveUsuario}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveUsuario",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Telesecundaria.DTOs.Usuarios.Request.UsuarioUpdateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.UsuariosController",
+    "Method": "GetById",
+    "RelativePath": "api/v1/Usuarios/ConsultarUsuario/{claveUsuario}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveUsuario",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Telesecundaria.Controllers.UsuariosController",
+    "Method": "Delete",
+    "RelativePath": "api/v1/Usuarios/eliminarUsuario/{claveUsuario}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "claveUsuario",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

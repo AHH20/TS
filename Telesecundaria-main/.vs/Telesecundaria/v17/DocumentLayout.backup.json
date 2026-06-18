@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\services\\implementations\\usuarioservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\services\\implementations\\usuarioservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\services\\implementations\\documentoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\services\\implementations\\documentoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\models\\usuariosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\usuariosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\services\\implementations\\rolesservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\services\\implementations\\rolesservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\repositories\\implementations\\usuariosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\repositories\\implementations\\usuariosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\repositories\\implementations\\expedientesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\repositories\\implementations\\expedientesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\dtos\\usuarios\\response\\usuarioresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\usuarios\\response\\usuarioresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\dtos\\usuarios\\request\\usuarioupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\usuarios\\request\\usuarioupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\models\\documentosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\documentosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\services\\interfaces\\idocumentoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\services\\interfaces\\idocumentoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\repositories\\interfaces\\idocumentosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\repositories\\interfaces\\idocumentosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\repositories\\implementations\\documentosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\repositories\\implementations\\documentosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\dtos\\documentos\\response\\documentoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\documentos\\response\\documentoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\controllers\\documentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\controllers\\documentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\nueva carpeta\\telesecundaria-main (1)\\telesecundaria-main\\telesecundaria\\controllers\\expedientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\controllers\\expedientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsuarioUpdateRequest.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\DTOs\\Usuarios\\Request\\UsuarioUpdateRequest.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\Usuarios\\Request\\UsuarioUpdateRequest.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\DTOs\\Usuarios\\Request\\UsuarioUpdateRequest.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\Usuarios\\Request\\UsuarioUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T01:00:34.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsuarioResponse.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\DTOs\\Usuarios\\Response\\UsuarioResponse.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\Usuarios\\Response\\UsuarioResponse.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\DTOs\\Usuarios\\Response\\UsuarioResponse.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\Usuarios\\Response\\UsuarioResponse.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T01:00:46.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuariosEntity.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Models\\UsuariosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\UsuariosEntity.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Models\\UsuariosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\UsuariosEntity.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T00:58:13.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsuariosRepository.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Repositories\\Implementations\\UsuariosRepository.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Repositories\\Implementations\\UsuariosRepository.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Repositories\\Implementations\\UsuariosRepository.cs",
+              "RelativeToolTip": "Telesecundaria\\Repositories\\Implementations\\UsuariosRepository.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAkwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T01:05:02.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Program.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Program.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Program.cs",
+              "RelativeToolTip": "Telesecundaria\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAACAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T00:16:10.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DocumentoServices.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Services\\Implementations\\DocumentoServices.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Services\\Implementations\\DocumentoServices.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Services\\Implementations\\DocumentoServices.cs",
+              "RelativeToolTip": "Telesecundaria\\Services\\Implementations\\DocumentoServices.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAFMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T22:45:58.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioServices.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Services\\Implementations\\UsuarioServices.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Services\\Implementations\\UsuarioServices.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Services\\Implementations\\UsuarioServices.cs",
+              "RelativeToolTip": "Telesecundaria\\Services\\Implementations\\UsuarioServices.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T01:38:44.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExpedientesRepository.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Repositories\\Implementations\\ExpedientesRepository.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Repositories\\Implementations\\ExpedientesRepository.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Repositories\\Implementations\\ExpedientesRepository.cs",
+              "RelativeToolTip": "Telesecundaria\\Repositories\\Implementations\\ExpedientesRepository.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAgwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T01:30:25.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RolesServices.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Services\\Implementations\\RolesServices.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Services\\Implementations\\RolesServices.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Services\\Implementations\\RolesServices.cs",
+              "RelativeToolTip": "Telesecundaria\\Services\\Implementations\\RolesServices.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T01:39:25.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DocumentoResponse.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\DTOs\\Documentos\\Response\\DocumentoResponse.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\Documentos\\Response\\DocumentoResponse.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\DTOs\\Documentos\\Response\\DocumentoResponse.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\Documentos\\Response\\DocumentoResponse.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA+wA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T23:14:28.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IDocumentosRepository.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Repositories\\Interfaces\\IDocumentosRepository.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Repositories\\Interfaces\\IDocumentosRepository.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Repositories\\Interfaces\\IDocumentosRepository.cs",
+              "RelativeToolTip": "Telesecundaria\\Repositories\\Interfaces\\IDocumentosRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T23:14:59.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DocumentosRepository.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Repositories\\Implementations\\DocumentosRepository.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Repositories\\Implementations\\DocumentosRepository.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Repositories\\Implementations\\DocumentosRepository.cs",
+              "RelativeToolTip": "Telesecundaria\\Repositories\\Implementations\\DocumentosRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T22:58:08.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DocumentosEntity.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Models\\DocumentosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\DocumentosEntity.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Models\\DocumentosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\DocumentosEntity.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA+wA8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T23:14:48.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IDocumentoServices.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Services\\Interfaces\\IDocumentoServices.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Services\\Interfaces\\IDocumentoServices.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Services\\Interfaces\\IDocumentoServices.cs",
+              "RelativeToolTip": "Telesecundaria\\Services\\Interfaces\\IDocumentoServices.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAzwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T23:01:10.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DocumentosController.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Controllers\\DocumentosController.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Controllers\\DocumentosController.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Controllers\\DocumentosController.cs",
+              "RelativeToolTip": "Telesecundaria\\Controllers\\DocumentosController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAIwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T23:08:56.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ExpedientesController.cs",
+              "DocumentMoniker": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Controllers\\ExpedientesController.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Controllers\\ExpedientesController.cs",
+              "ToolTip": "D:\\Nueva carpeta\\Telesecundaria-main (1)\\Telesecundaria-main\\Telesecundaria\\Controllers\\ExpedientesController.cs",
+              "RelativeToolTip": "Telesecundaria\\Controllers\\ExpedientesController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAADwv3UAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T22:59:00.892Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
