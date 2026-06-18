@@ -1,0 +1,1403 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\repositories\\implementations\\alumnosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\repositories\\implementations\\alumnosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\usuariosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\usuariosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\persistence\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\persistence\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\documentosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\documentosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\empleadorolentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\empleadorolentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\controllers\\alumnoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\controllers\\alumnoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\repositories\\interfaces\\ialumnosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\repositories\\interfaces\\ialumnosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\repositories\\interfaces\\iconvocatoriasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\repositories\\interfaces\\iconvocatoriasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\services\\interfaces\\ialumnosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\services\\interfaces\\ialumnosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\services\\implementations\\alumnosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\services\\implementations\\alumnosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\repositories\\implementations\\convocatoriasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\repositories\\implementations\\convocatoriasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\services\\interfaces\\iconvocatoriasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\services\\interfaces\\iconvocatoriasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\services\\implementations\\convocatoriasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\services\\implementations\\convocatoriasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\controllers\\convocatoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\controllers\\convocatoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\alumnosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\alumnosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\tiponotificacionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\tiponotificacionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\detallerevisionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\detallerevisionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\adjuncionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\adjuncionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\documentosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\documentosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\detalleadjuncionoriginaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\detalleadjuncionoriginaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\adjuncionesoriginalesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\adjuncionesoriginalesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\validaciondocumentosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\validaciondocumentosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\asignaciongrupodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\asignaciongrupodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\tutoresalumnosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\tutoresalumnosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\gruposdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\gruposdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\alumnosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\alumnosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\empleadoroldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\empleadoroldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\empleadosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\empleadosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\expedientesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\expedientesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\entregasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\entregasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\detallerevisiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\detallerevisiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\citasinscripciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\citasinscripciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\revisionesaceptadasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\revisionesaceptadasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\enviosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\enviosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\revisionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\revisionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\detalleadjunciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\detalleadjunciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\notificacionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\notificacionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\destinonotificaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\destinonotificaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\requisitosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\requisitosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\adjuncionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\adjuncionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\documentosaspirantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\documentosaspirantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\publicacionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\publicacionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\receptoresdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\receptoresdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\filavirtualdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\filavirtualdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\direccionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\direccionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\aspirantesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\aspirantesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\tutoresdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\tutoresdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\tutoraspirantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\tutoraspirantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\rolesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\rolesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\convocatoriasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\convocatoriasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\tiponotificacionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\tiponotificacionesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\tipodocumentosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\tipodocumentosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\dtos\\galeriaimagenesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\dtos\\galeriaimagenesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\galeriaimagenesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\galeriaimagenesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\filavirtualentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\filavirtualentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\validaciondocumentosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\validaciondocumentosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\usuariosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\usuariosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\tutoresentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\tutoresentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\tutoresalumnosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\tutoresalumnosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\tutoraspiranteentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\tutoraspiranteentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\tipodocumentosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\tipodocumentosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\rolesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\rolesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\revisionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\revisionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\revisionesaceptadasentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\revisionesaceptadasentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\requisitosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\requisitosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\receptoresentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\receptoresentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\publicacionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\publicacionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\notificacionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\notificacionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\gruposentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\gruposentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\expedientesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\expedientesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\enviosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\enviosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\entregasentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\entregasentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\empleadosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\empleadosentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\documentosaspiranteentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\documentosaspiranteentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\direccionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\direccionesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\detalleadjuncionoriginalentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\detalleadjuncionoriginalentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\detalleadjuncionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\detalleadjuncionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\destinonotificacionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\destinonotificacionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\convocatoriasentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\convocatoriasentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\citasinscripcionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\citasinscripcionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\aspirantesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\aspirantesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\asignaciongrupoentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\asignaciongrupoentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\models\\adjuncionesoriginalesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\models\\adjuncionesoriginalesentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|d:\\tele\\telesecundaria-main\\telesecundaria-main\\telesecundaria\\telesecundaria.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6634803E-F507-4D73-88BF-F499E6FB1905}|Telesecundaria\\Telesecundaria.csproj|solutionrelative:telesecundaria\\telesecundaria.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlumnosRepository.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Repositories\\Implementations\\AlumnosRepository.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Repositories\\Implementations\\AlumnosRepository.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Repositories\\Implementations\\AlumnosRepository.cs",
+              "RelativeToolTip": "Telesecundaria\\Repositories\\Implementations\\AlumnosRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:50:24.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AlumnosService.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Services\\Implementations\\AlumnosService.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Services\\Implementations\\AlumnosService.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Services\\Implementations\\AlumnosService.cs",
+              "RelativeToolTip": "Telesecundaria\\Services\\Implementations\\AlumnosService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:50:54.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConvocatoriasService.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Services\\Implementations\\ConvocatoriasService.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Services\\Implementations\\ConvocatoriasService.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Services\\Implementations\\ConvocatoriasService.cs",
+              "RelativeToolTip": "Telesecundaria\\Services\\Implementations\\ConvocatoriasService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:47:50.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IConvocatoriasService.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Services\\Interfaces\\IConvocatoriasService.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Services\\Interfaces\\IConvocatoriasService.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Services\\Interfaces\\IConvocatoriasService.cs",
+              "RelativeToolTip": "Telesecundaria\\Services\\Interfaces\\IConvocatoriasService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:47:09.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Persistence\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Persistence\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Persistence\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Telesecundaria\\Persistence\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwC0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:15:31.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuariosDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\UsuariosDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\UsuariosDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\UsuariosDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\UsuariosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:24:53.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAlumnosRepository.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Repositories\\Interfaces\\IAlumnosRepository.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Repositories\\Interfaces\\IAlumnosRepository.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Repositories\\Interfaces\\IAlumnosRepository.cs",
+              "RelativeToolTip": "Telesecundaria\\Repositories\\Interfaces\\IAlumnosRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:50:02.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IConvocatoriasRepository.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Repositories\\Interfaces\\IConvocatoriasRepository.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Repositories\\Interfaces\\IConvocatoriasRepository.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Repositories\\Interfaces\\IConvocatoriasRepository.cs",
+              "RelativeToolTip": "Telesecundaria\\Repositories\\Interfaces\\IConvocatoriasRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:45:31.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAlumnosService.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Services\\Interfaces\\IAlumnosService.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Services\\Interfaces\\IAlumnosService.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Services\\Interfaces\\IAlumnosService.cs",
+              "RelativeToolTip": "Telesecundaria\\Services\\Interfaces\\IAlumnosService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:50:41.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AlumnosController.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Controllers\\AlumnosController.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Controllers\\AlumnosController.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Controllers\\AlumnosController.cs",
+              "RelativeToolTip": "Telesecundaria\\Controllers\\AlumnosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:51:19.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConvocatoriasRepository.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Repositories\\Implementations\\ConvocatoriasRepository.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Repositories\\Implementations\\ConvocatoriasRepository.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Repositories\\Implementations\\ConvocatoriasRepository.cs",
+              "RelativeToolTip": "Telesecundaria\\Repositories\\Implementations\\ConvocatoriasRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:46:18.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmpleadoRolEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\EmpleadoRolEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\EmpleadoRolEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\EmpleadoRolEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\EmpleadoRolEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:15:03.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DocumentosEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DocumentosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\DocumentosEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DocumentosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\DocumentosEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:13:51.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Program.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Program.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Program.cs",
+              "RelativeToolTip": "Telesecundaria\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T02:21:26.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ConvocatoriasController.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Controllers\\ConvocatoriasController.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Controllers\\ConvocatoriasController.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Controllers\\ConvocatoriasController.cs",
+              "RelativeToolTip": "Telesecundaria\\Controllers\\ConvocatoriasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:49:04.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AlumnosEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\AlumnosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\AlumnosEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\AlumnosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\AlumnosEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:09:11.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\appsettings.json",
+              "RelativeDocumentMoniker": "Telesecundaria\\appsettings.json",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\appsettings.json",
+              "RelativeToolTip": "Telesecundaria\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T02:19:41.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdjuncionesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\AdjuncionesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\AdjuncionesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\AdjuncionesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\AdjuncionesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:03:06.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DetalleRevisionEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DetalleRevisionEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\DetalleRevisionEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DetalleRevisionEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\DetalleRevisionEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:08:08.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TipoNotificacionesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\TipoNotificacionesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\TipoNotificacionesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\TipoNotificacionesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\TipoNotificacionesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:56:51.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DocumentosDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DocumentosDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\DocumentosDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DocumentosDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\DocumentosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:33:24.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DetalleAdjuncionOriginalDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DetalleAdjuncionOriginalDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\DetalleAdjuncionOriginalDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DetalleAdjuncionOriginalDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\DetalleAdjuncionOriginalDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:32:48.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdjuncionesOriginalesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\AdjuncionesOriginalesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\AdjuncionesOriginalesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\AdjuncionesOriginalesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\AdjuncionesOriginalesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:31:16.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ValidacionDocumentosDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\ValidacionDocumentosDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\ValidacionDocumentosDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\ValidacionDocumentosDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\ValidacionDocumentosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:30:47.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AsignacionGrupoDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\AsignacionGrupoDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\AsignacionGrupoDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\AsignacionGrupoDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\AsignacionGrupoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:30:15.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TutoresAlumnosDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\TutoresAlumnosDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\TutoresAlumnosDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\TutoresAlumnosDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\TutoresAlumnosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:29:34.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GruposDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\GruposDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\GruposDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\GruposDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\GruposDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:28:46.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AlumnosDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\AlumnosDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\AlumnosDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\AlumnosDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\AlumnosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:27:13.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EmpleadoRolDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\EmpleadoRolDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\EmpleadoRolDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\EmpleadoRolDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\EmpleadoRolDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:25:44.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EmpleadosDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\EmpleadosDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\EmpleadosDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\EmpleadosDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\EmpleadosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:24:12.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ExpedientesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\ExpedientesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\ExpedientesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\ExpedientesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\ExpedientesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:22:22.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EntregasDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\EntregasDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\EntregasDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\EntregasDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\EntregasDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:21:54.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DetalleRevisionDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DetalleRevisionDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\DetalleRevisionDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DetalleRevisionDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\DetalleRevisionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:21:28.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CitasInscripcionDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\CitasInscripcionDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\CitasInscripcionDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\CitasInscripcionDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\CitasInscripcionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:20:55.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RevisionesAceptadasDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\RevisionesAceptadasDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\RevisionesAceptadasDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\RevisionesAceptadasDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\RevisionesAceptadasDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:59:27.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EnviosDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\EnviosDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\EnviosDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\EnviosDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\EnviosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:58:59.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RevisionesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\RevisionesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\RevisionesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\RevisionesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\RevisionesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:57:23.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DetalleAdjuncionDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DetalleAdjuncionDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\DetalleAdjuncionDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DetalleAdjuncionDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\DetalleAdjuncionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:56:47.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "NotificacionesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\NotificacionesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\NotificacionesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\NotificacionesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\NotificacionesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:56:10.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DestinoNotificacionDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DestinoNotificacionDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\DestinoNotificacionDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DestinoNotificacionDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\DestinoNotificacionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:55:45.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RequisitosDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\RequisitosDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\RequisitosDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\RequisitosDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\RequisitosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:54:48.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AdjuncionesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\AdjuncionesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\AdjuncionesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\AdjuncionesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\AdjuncionesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:54:11.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DocumentosAspiranteDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DocumentosAspiranteDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\DocumentosAspiranteDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DocumentosAspiranteDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\DocumentosAspiranteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:53:27.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PublicacionesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\PublicacionesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\PublicacionesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\PublicacionesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\PublicacionesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:52:52.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ReceptoresDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\ReceptoresDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\ReceptoresDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\ReceptoresDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\ReceptoresDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:52:10.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FilaVirtualDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\FilaVirtualDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\FilaVirtualDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\FilaVirtualDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\FilaVirtualDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:51:38.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DireccionesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DireccionesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\DireccionesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\DireccionesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\DireccionesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:49:21.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AspirantesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\AspirantesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\AspirantesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\AspirantesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\AspirantesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:48:43.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "TutoresDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\TutoresDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\TutoresDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\TutoresDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\TutoresDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:48:12.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "TutorAspiranteDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\TutorAspiranteDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\TutorAspiranteDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\TutorAspiranteDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\TutorAspiranteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:47:48.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "RolesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\RolesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\RolesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\RolesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\RolesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:47:13.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ConvocatoriasDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\ConvocatoriasDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\ConvocatoriasDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\ConvocatoriasDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\ConvocatoriasDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:46:31.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "TipoNotificacionesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\TipoNotificacionesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\TipoNotificacionesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\TipoNotificacionesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\TipoNotificacionesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:45:50.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "TipoDocumentosDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\TipoDocumentosDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\TipoDocumentosDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\TipoDocumentosDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\TipoDocumentosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:44:44.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "GaleriaImagenesDTO.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\GaleriaImagenesDTO.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\DTOs\\GaleriaImagenesDTO.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\DTOs\\GaleriaImagenesDTO.cs",
+              "RelativeToolTip": "Telesecundaria\\DTOs\\GaleriaImagenesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:43:48.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "GaleriaImagenesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\GaleriaImagenesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\GaleriaImagenesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\GaleriaImagenesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\GaleriaImagenesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:52:00.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "FilaVirtualEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\FilaVirtualEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\FilaVirtualEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\FilaVirtualEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\FilaVirtualEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:01:37.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ValidacionDocumentosEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\ValidacionDocumentosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\ValidacionDocumentosEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\ValidacionDocumentosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\ValidacionDocumentosEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:12:27.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UsuariosEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\UsuariosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\UsuariosEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\UsuariosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\UsuariosEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:14:36.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "TutoresEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\TutoresEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\TutoresEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\TutoresEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\TutoresEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:58:37.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "TutoresAlumnosEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\TutoresAlumnosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\TutoresAlumnosEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\TutoresAlumnosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\TutoresAlumnosEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:10:54.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "TutorAspiranteEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\TutorAspiranteEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\TutorAspiranteEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\TutorAspiranteEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\TutorAspiranteEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:57:55.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "TipoDocumentosEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\TipoDocumentosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\TipoDocumentosEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\TipoDocumentosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\TipoDocumentosEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:56:21.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "RolesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\RolesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\RolesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\RolesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\RolesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:57:27.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "RevisionesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\RevisionesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\RevisionesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\RevisionesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\RevisionesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:04:59.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "RevisionesAceptadasEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\RevisionesAceptadasEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\RevisionesAceptadasEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\RevisionesAceptadasEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\RevisionesAceptadasEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:07:29.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "RequisitosEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\RequisitosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\RequisitosEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\RequisitosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\RequisitosEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:03:29.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ReceptoresEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\ReceptoresEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\ReceptoresEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\ReceptoresEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\ReceptoresEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:00:00.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "PublicacionesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\PublicacionesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\PublicacionesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\PublicacionesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\PublicacionesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:01:13.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "NotificacionesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\NotificacionesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\NotificacionesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\NotificacionesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\NotificacionesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:04:08.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "GruposEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\GruposEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\GruposEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\GruposEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\GruposEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:11:18.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ExpedientesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\ExpedientesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\ExpedientesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\ExpedientesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\ExpedientesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:08:52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "EnviosEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\EnviosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\EnviosEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\EnviosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\EnviosEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:06:51.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "EntregasEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\EntregasEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\EntregasEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\EntregasEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\EntregasEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:08:21.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "EmpleadosEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\EmpleadosEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\EmpleadosEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\EmpleadosEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\EmpleadosEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:14:11.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "DocumentosAspiranteEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DocumentosAspiranteEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\DocumentosAspiranteEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DocumentosAspiranteEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\DocumentosAspiranteEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:02:07.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "DireccionesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DireccionesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\DireccionesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DireccionesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\DireccionesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:00:50.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "DetalleAdjuncionOriginalEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DetalleAdjuncionOriginalEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\DetalleAdjuncionOriginalEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DetalleAdjuncionOriginalEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\DetalleAdjuncionOriginalEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:13:35.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "DetalleAdjuncionEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DetalleAdjuncionEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\DetalleAdjuncionEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DetalleAdjuncionEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\DetalleAdjuncionEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:04:35.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "DestinoNotificacionEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DestinoNotificacionEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\DestinoNotificacionEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\DestinoNotificacionEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\DestinoNotificacionEntity.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:03:53.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ConvocatoriasEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\ConvocatoriasEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\ConvocatoriasEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\ConvocatoriasEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\ConvocatoriasEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:57:14.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "CitasInscripcionEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\CitasInscripcionEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\CitasInscripcionEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\CitasInscripcionEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\CitasInscripcionEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:06:39.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "AspirantesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\AspirantesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\AspirantesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\AspirantesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\AspirantesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:59:30.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "AsignacionGrupoEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\AsignacionGrupoEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\AsignacionGrupoEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\AsignacionGrupoEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\AsignacionGrupoEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:11:46.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "AdjuncionesOriginalesEntity.cs",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\AdjuncionesOriginalesEntity.cs",
+              "RelativeDocumentMoniker": "Telesecundaria\\Models\\AdjuncionesOriginalesEntity.cs",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Models\\AdjuncionesOriginalesEntity.cs",
+              "RelativeToolTip": "Telesecundaria\\Models\\AdjuncionesOriginalesEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAB/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:13:04.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Telesecundaria.csproj",
+              "DocumentMoniker": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Telesecundaria.csproj",
+              "RelativeDocumentMoniker": "Telesecundaria\\Telesecundaria.csproj",
+              "ToolTip": "D:\\Tele\\Telesecundaria-main\\Telesecundaria-main\\Telesecundaria\\Telesecundaria.csproj",
+              "RelativeToolTip": "Telesecundaria\\Telesecundaria.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-15T20:01:09.345Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
